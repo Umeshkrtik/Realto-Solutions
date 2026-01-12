@@ -1,0 +1,136 @@
+/* MAIN SECTION */
+.hero {
+
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+.hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  background: linear-gradient(90deg, #0c0c0c, #b81717);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #4b5563;
+  max-width: 520px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 16px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  border: none;
+  color: #fff;
+  background: linear-gradient(90deg, #050505, #e70725);
+}
+
+.btn.primary:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #050505, #ec2c46);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: #080808;
+  border: 2px solid #111111;
+}
+
+.btn.secondary:hover {
+  color: #fff;
+  background: linear-gradient(90deg, #050505, #ec2c46);
+  transform: scale(1.05);
+}
+
+/* RIGHT IMAGE */
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* PAGE LOAD ANIMATION */
+.animate-left {
+  animation: slideLeft 1s ease forwards;
+}
+
+.animate-right {
+  animation: slideRight 1s ease forwards;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    margin: auto;
+  }
+}

@@ -1,0 +1,218 @@
+/* ===== Impact Hero ===== */
+.impact-hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.65);
+  height: 100%;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 80px;
+}
+
+.overlay h2 {
+  font-size: 38px;
+}
+
+.overlay span {
+  font-style: italic;
+  color: #D4100C;
+}
+
+.overlay p {
+  max-width: 900px;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 15px 0 25px;
+}
+
+.cta-btn {
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom:25px ;
+}
+
+.cta-btn:hover {
+  background: linear-gradient(90deg, #0c0c0c, #b81717);
+
+ color:#fff
+}
+
+/* ===== Testimonials Section ===== */
+.testimonials {
+  display: flex;
+  max-width: 1100px;
+  margin: -80px auto 100px;
+  z-index: 2;
+  position: relative;
+}
+
+/* Left */
+.testimonial-left {
+  width: 50%;
+  background:  linear-gradient(
+    135deg,                 
+     #D4100C 50%,              
+    #1c1c1c 30%,
+    #2a0f12 70%,              
+    #000000  100%           
+  );
+  color: #fff;
+  padding: 50px;
+}
+
+.label {
+  font-style: italic;
+  font-size: 14px;
+}
+
+.testimonial-left h3 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.line {
+  width: 50px;
+  height: 2px;
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.testimonial-left p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.more-btn {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.more-btn button {
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+/* Right Slider */
+.testimonial-right {
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 50px;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+.testimonial-right::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,                 
+    #000000 0%,              
+    #1c1c1c 45%,
+    #2a0f12 30%,              
+    #D4100C 100%              
+  );
+}
+
+.testimonial-right * {
+  position: relative;
+}
+
+.quote {
+  font-size: 40px;
+}
+
+.review {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 20px 0;
+  animation: fade 0.8s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stars {
+  color: gold;
+  font-size: 18px;
+}
+
+.testimonial-right h4 {
+  margin: 15px 0 25px;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.dots .active {
+  background: #fff;
+}
+
+/* ===== Scroll Animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(0.95);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .testimonials {
+    flex-direction: column;
+  }
+  .testimonial-left,
+  .testimonial-right {
+    width: 100%;
+  }
+  .overlay {
+    padding: 40px 20px;
+  }
+}

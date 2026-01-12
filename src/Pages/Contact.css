@@ -1,0 +1,149 @@
+.contact-section {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+}
+
+/* COMMON */
+.small-title {
+  font-size: 14px;
+  color: #D4100C;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 34px;
+  margin: 10px 0;
+  color: #D4100C;
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: #D4100C;
+  margin-bottom: 30px;
+}
+
+/* FORM INPUTS */
+.contact-form form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #464545;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-top: 12px;
+    
+}
+ 
+/* TEXTAREA HOVER */
+.contact-form form input:hover,
+.contact-form textarea:hover {
+  cursor: pointer;
+  border: 3px solid #000;
+  background-color: #ffffff;
+
+}
+.contact-form textarea:focus,
+.contact-form form input:focus {
+  border-color: #b8252c;
+  box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.15);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  min-height: 120px;
+  margin-bottom: 20px;
+}
+
+.captcha {
+  margin-bottom: 20px;
+}
+
+.captcha label {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+button {
+  background: #D4100C;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* RIGHT INFO */
+.contact-info .info-box {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.info-box svg {
+  font-size: 30px;
+  color: #1e1e1f;
+}
+
+.info-box h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.info-box p {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* SOCIAL */
+.social-section h4 {
+  margin-bottom: 12px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+ 
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.fb { background: #1877f2; }
+.tw { background: #1da1f2; }
+.yt { background: #ff0000; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

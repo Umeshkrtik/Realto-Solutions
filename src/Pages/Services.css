@@ -1,0 +1,115 @@
+/* ===== SERVICES SECTION ===== */
+.services {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+/* ===== HEADER ===== */
+.services-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.services-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+}
+
+.services-header span {
+  color: #D4100C;
+  font-style: italic;
+}
+
+.underline {
+  width: 70px;
+  height: 3px;
+  background: #D4100C;
+  margin: 12px auto 0;
+}
+
+/* ===== GRID ===== */
+.services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* ===== SERVICE CARD ===== */
+.service-card {
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px solid transparent;
+  background: #fff;
+
+  /* animation base */
+  opacity: 0;
+  transition: transform 0.6s ease, box-shadow 0.6s ease, opacity 0.6s ease;
+  will-change: transform, opacity;
+}
+
+/* ===== TEXT ===== */
+.service-card h3 {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #0c0c0c;
+}
+
+.service-card p {
+  margin: 15px 0;
+  font-size: 15px;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+.service-card a {
+  font-weight: 600;
+  color: #D4100C;
+  text-decoration: none;
+}
+
+/* ===== ICON ===== */
+.services-icon {
+  width: 50px;
+  height: auto;
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.animate-top {
+  transform: translateY(-50px);
+}
+
+.animate-left {
+  transform: translateX(-60px);
+}
+
+.animate-right {
+  transform: translateX(60px);
+}
+
+/* ===== WHEN CARD IS VISIBLE ===== */
+.service-card.show {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .animate-left,
+  .animate-right {
+    transform: translateY(40px);
+  }
+}
+/* ===== HOVER EFFECT ===== */
+.service-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  border-color: #D4100C;
+}
+

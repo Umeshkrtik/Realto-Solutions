@@ -1,0 +1,107 @@
+.partner-section {
+  background: #fff;
+  padding: 70px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.partner-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.partner-section h2 span {
+  font-style: italic;
+  color: #d81d1d;
+}
+
+.underline {
+  width: 60px;
+  height: 2px;
+  background: #d81d36;
+  margin: 12px auto 40px;
+}
+
+/* ===== Slider Wrapper ===== */
+.partner-slider {
+  width: calc(100% - 60px);
+  margin: 0 auto;         
+  overflow: hidden;
+}
+
+/* ===== Slider Track ===== */
+.partner-track {
+  display: flex;
+  width: calc(260px * 10); /* 🔥 updated for bigger cards */
+  animation: slide 25s linear infinite;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-260px * 5));
+  }
+}
+
+/* Pause on hover */
+.partner-slider:hover .partner-track {
+  animation-play-state: paused;
+}
+
+/* ===== Logo Card ===== */
+.partner-card {
+  width: 240px;            /* 🔥 increased width */
+  height: 130px;           /* 🔥 increased height */
+  margin: 0 10px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;      /* little smoother */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-6px);
+}
+
+.partner-card img {
+  max-width: 85%;
+  max-height: 75%;
+  object-fit: contain;
+}
+
+/* ===== Dots ===== */
+.dots {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d1d5db;
+}
+
+.dots .active {
+  background: #1d4ed8;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .partner-track {
+    animation-duration: 40s;
+  }
+
+  .partner-card {
+    width: 200px;
+    height: 110px;
+  }
+}

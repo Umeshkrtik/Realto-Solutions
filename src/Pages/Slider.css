@@ -1,0 +1,127 @@
+/* FULL SCREEN */
+.slider-wrapper {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* TRACK */
+.slider-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.8s ease-in-out;
+}
+
+/* EACH SLIDE */
+.slide {
+  min-width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+
+/* IMAGE – 75% */
+.slide-image {
+  width: 75%;
+  height: 100%;
+}
+
+.slide-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTENT – 25% */
+.slide-content {
+  width: 25%;
+    background: linear-gradient(
+    135deg,                  
+    #000000 0%,         
+    #1c1c1c 45%,
+    #2a0f12 70%,             
+    #D4100C 100%              
+  );
+  color: #fff;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slide-content span {
+  color: #38bdf8;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+
+}
+
+.slide-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.slide-content p {
+  color: #cbd5f5;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.slide-content button {
+  margin-top: 25px;
+  padding: 12px 20px;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  background: linear-gradient(
+    135deg,                 
+    #f1f0f0 0%,               
+    #6654b6 45%,
+    #2a0f12 70%,             
+    #D4100C 100%             
+  );
+  color: #fcfcfd;
+  font-weight: 600;
+  cursor: pointer;
+border-radius: 30px;
+  transition: background 0.3s ease;
+}
+
+.slide-content button:hover {
+  background: #0ea5e9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .slide {
+    flex-direction: column;
+  }
+
+  .slide-image,
+  .slide-content {
+    width: 100%;
+    height: 50%;
+  }
+
+  .slide-content {
+    padding: 30px;
+  }
+}
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.brand-row img {
+  width: 28px;
+  height: auto;
+}
+
+.brand-row span {
+  font-size: 14px;
+  color: #38bdf8;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
